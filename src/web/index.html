@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PROGRES Atlas</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+    <div class="container">
+      <header class="hero card">
+        <div class="hero-copy">
+          <div class="eyebrow">PROGRES / live academic view</div>
+          <h1>Atlas Dashboard</h1>
+          <p class="sub">
+            Fast login, clear semester grouping, and a more polished academic snapshot.
+          </p>
+        </div>
+        <div class="hero-meta">
+          <a class="link" href="/api/health">API health</a>
+          <div class="hero-chip">Telegram-ready data</div>
+        </div>
+      </header>
+
+      <section class="card panel">
+        <form id="loginForm" class="form">
+          <div class="field">
+            <label class="label">Username</label>
+            <input id="username" class="input" placeholder="2023..." autocomplete="username" />
+          </div>
+          <div class="field">
+            <label class="label">Password</label>
+            <input id="password" type="password" class="input" autocomplete="current-password" />
+          </div>
+          <div class="field">
+            <label class="label">BAC UUID</label>
+            <input id="uuid" class="input" placeholder="cd616db0-..." autocomplete="off" />
+          </div>
+          <div class="field action-field">
+            <button class="btn" type="submit">Fetch</button>
+          </div>
+        </form>
+        <p id="status" class="status"></p>
+      </section>
+
+      <section id="content" class="stack"></section>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
